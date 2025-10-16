@@ -1,0 +1,204 @@
+*{
+    padding: 0;
+    margin:0;
+    box-sizing: border-box;
+}
+.header{
+    width: 100%;
+    height: 10%;
+    padding: 20px 30px;
+    background-color: #090254;
+
+}
+.header h4{
+    align-content: center;
+    font-weight: bold;
+    font-family: arial black;
+    font-size: 30px;
+    color:white;
+}
+.upper-button{
+    width: 100%;
+    height: 100px;
+    display:flex;
+    padding: 30px;
+}
+.upper-button .left-box{
+    width: 50%;
+    height:100%;
+    display: flex;
+    align-items:center;
+}
+.upper-button .left-box input[type="checkbox"]{
+    width: 30px;
+    height:30px;
+    cursor: pointer;
+
+}
+.upper-button .left-box button,.upper-button .right-box button{
+    border: none; 
+    outline:none;
+    background-color: rgb(33, 33, 201);
+    padding:12px;
+    font-size: 18px;
+    font-family:'Times New Roman', Times, serif;
+    color:aliceblue;
+    margin:0px 10px;
+    cursor: pointer;
+}
+.upper-button .right-box{
+    width:50%;
+    height:120%;
+    display:flex;
+}
+.upper-button .right-box i{
+   color: #412a5ac1;
+   font-size:25px;
+   padding:10px;
+}
+.upper-button .right-box input{
+    width:70%;
+    padding:12px;
+    outline: none;
+    border:none;
+    border-left: 2px;
+    border-bottom: 2px solid rgb(10, 10, 77) ;
+    font-size: 18px;
+    font-family:'Times New Roman', Times, serif;
+    font-weight: bold;
+}
+.table-box{
+    width:100%;
+  
+}
+.table-box table{
+    width:100%;
+    border: 20px solid #31012df4;
+}
+.table-box table tr th{
+    border-right:5px solid #201f1f;
+    padding:5px 0px 5px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 25px;
+    border-bottom:5px solid #423e3e;
+    color: #3a0202ee;
+    font-weight:bolder;
+}
+.table-box table td{
+    border-right:2px solid #131212;
+    padding:8px 0px 5px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    border-bottom:3px solid #0b0b0b;
+    font-weight: bold;
+}
+.table-box table tr td button{
+    width:35%;
+    border:none; 
+    outline:none;
+    background-color: rgb(33, 33, 201);
+    font-size: 20px;
+    font-family:'Times New Roman', Times, serif;
+    color:aliceblue;
+    padding: 5px 0px 5px;
+}
+.model{
+    width: 0%;
+    height: auto;
+    background-color: pink;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform:translate(-50%,-50%);
+    display:flex;
+    border-top: 20px groove rgb(10, 10, 77);
+    opacity: 0;
+    z-index: -1;
+    transition: 0.3s ease-in-out;
+}
+.model.active{
+    opacity: 1;
+    z-index: 1;
+    width: 70%;
+}
+.model .close-icon{
+    position: absolute;
+    right: -20px;
+    top: -55px;
+    font-size: 35px;
+    padding:10px;
+    color:red;
+}
+.model .left-model{
+    width: 30%;
+    height:auto;
+    background-color: rgb(247, 201, 238);
+}
+.model .left-model .img-box{
+    width: 100%;
+    height:auto;
+    display:flex;
+    padding: 30px;
+    position:relative;
+}
+.model .left-model .img-box input{
+    width:40px;
+    height: 40px;
+    position:absolute;
+    right: 60px;
+    top: 90px;
+    opacity: 0;
+}
+.model .left-model .img-box i{
+    font-size:40px;
+    padding: 10px;
+    position:absolute;
+    right: 70px;
+    top: 80px;
+    color: #090254;
+}
+.model .left-model .img-box img{
+    border-radius: 10px;
+}
+.model .right-model{
+    width: 70%;
+    height:100%;
+    border-left: 10px groove  rgb(10, 10, 77) ;
+    padding:30px;
+}
+.model .right-model .input-box{
+    width:100%;
+    display:flex;
+    justify-content: space-between;
+}
+.model .right-model .input-box label{
+   font-size: 20px;
+   font-weight: bolder;
+   font-family: sans-serif;
+   margin:10px 5px;
+}
+.model .right-model  .input-box input{
+    width: 80%;
+    margin: 5px 0px;
+    border:none ;
+    padding:10px;
+    outline:none;
+    border-bottom: 5px solid rgb(10, 10, 77) ;
+    font-size: 18px;
+}
+.model .right-model  .input-box button{
+    width:50%;
+    border: none; 
+    outline:none;
+    background-color: rgb(33, 33, 201);
+    padding:12px;
+    font-size: 16px;
+    font-family:'Times New Roman', Times, serif;
+    color:aliceblue;
+    margin:10px 5px;
+}
+.model .right-model  .input-box button:disabled{
+    filter: grayscale(90%);
+}
+

@@ -1,0 +1,106 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/CRUD.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+    <link rel="shortcut icon" href="./img/logo.jpeg" type="image/jpeg">
+    <title> CRUD APPLICATION</title>
+ </head>
+ <body style="background-image: url(./img/bgimg.jpg);">
+    <div class="header">
+        <h4 align="center"> EMPLOYEE MANAGEMENT</h4>
+    </div>
+    <div class="upper-button">
+        <div class="left-box">
+            <button id="add-btn"><i class="fa fa-plus"></i>&nbsp; Add New Employee</button>
+            <button id="del-all-btn" style="background-color: brown;"><i class="fa fa-eraser"></i>&nbsp;Clear All Data</button>
+            <input type="checkbox" name="" id="del-all-box">
+        </div>
+        <div class="right-box">
+            <i class="fa fa-search ">&nbsp;</i>
+            <input type="text" id="Emp_ID" placeholder=" Search For an  Employee">
+            <button style="background-color: rgb(114, 30, 135);"> Serach </button> 
+        </div>
+    </div>
+    <div class="table-box">
+        <table boder="1" > 
+            <tr bgcolor="pink">
+                <th> SL No.</th>
+                <th> Profile </th>
+                <th> Emp_Id </th>
+                <th> Emp_Name </th>
+                <th> Age </th>
+                <th> Qualification </th>
+                <th> Designation </th>
+                <th> Contact_No </th>
+                <th> E-mail ID </th>
+                <th> Dept_Name </th>
+                <th> Salary </th>
+                <th> Actions </th>
+            </tr>
+            <tbody id="table-data" bgcolor="white">
+
+            </tbody>
+            
+        </table>
+    </div>
+    <div class="model">
+        <i class="fa fa-times-circle close-icon"></i>
+        <div class="left-model">
+            <div class="img-box">
+                <img src="img/user image.png" id="profile-pic" width="150" height="150" alt="no photo">
+                <i class="fa fa-plus"></i>
+                <input type="file" id="upload-field">
+            </div>
+        </div>
+        <div class="right-model">
+            <form id="register-form">
+                <div class="input-box">
+                <label for="id">Emp_ID</label>
+                <input type="text" required id="id">
+            </div>
+            <div class="input-box">
+                <label for="name">Emp_Name</label>
+                <input type="text"required id="name">
+           </div>
+            <div class="input-box">
+                <label for="age">Age</label>
+                <input type="text"required id="age">
+            </div>
+            <div class="input-box">
+                <label for="study">Qualification</label>
+                <input type="text"required id="study">
+            </div>
+            <div class="input-box">
+                <label for="desg">Designation</label>
+                <input type="text"required id="desg">
+            </div>
+            <div class="input-box">
+                <label for="number">Contact_No</label>
+                <input type="integer"required id="number">
+            </div>
+            <div class="input-box">
+                <label for="E-mail">E-mail ID</label>
+                <input type="text"required id="E-mail">
+            </div>
+            <div class="input-box">
+                <label for="department">Dept_Name</label>
+                <input type="text"required id="department">
+            </div>
+            <div class="input-box">
+                <label for="sal">Salary</label>
+                <input type="text"required id="sal">
+            </div>
+            <div class="input-box">
+                <button style="background-color: blue;" id="register-btn">Register</button>
+                <button id="update-btn" disabled="disabled" style="background-color: blueviolet;">Update</button>
+            </div>
+            </form>
+        </div>
+    </div>
+    <script src="js/CRUD.js"></script>
+ </body>
+ </html>
